@@ -31,7 +31,23 @@ This project explores machine learning techniques for cardiovascular risk predic
 
 ## 📁 Project Structure
 
-Update this section to match the actual files in the repository.
+
+Heart-Attack-Prediction-System/
+│
+├── heart.csv
+├── requirements.txt
+├── README.md
+├── LICENSE
+│
+├── Notebooks/
+│   └── Machine Learning Notebooks
+│
+├── Reports/
+│   └── Model Evaluation Report
+│
+└── Images/
+    └── Workflow Diagram
+
 
 ## ⚙️ Installation
 
